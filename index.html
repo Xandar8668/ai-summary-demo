@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI 管理者摘要 Demo（展示版）</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 40px 16px;
+      color: #1f2937;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      padding: 32px;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #6b7280;
+      margin-bottom: 24px;
+    }
+    textarea {
+      width: 100%;
+      min-height: 140px;
+      padding: 12px;
+      font-size: 14px;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      resize: vertical;
+    }
+    button {
+      margin-top: 16px;
+      padding: 12px 20px;
+      font-size: 14px;
+      border-radius: 8px;
+      border: none;
+      background: #2563eb;
+      color: #ffffff;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    .result {
+      margin-top: 32px;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 24px;
+    }
+    .block {
+      margin-bottom: 24px;
+    }
+    .block h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+    .block ul {
+      padding-left: 20px;
+    }
+    .risk {
+      color: #b91c1c;
+    }
+    .note {
+      font-size: 12px;
+      color: #6b7280;
+      border-top: 1px dashed #e5e7eb;
+      padding-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AI 管理者摘要 Demo</h1>
+    <div class="subtitle">展示用靜態頁面｜非實際 AI 運算</div>
+
+    <label>📄 貼上會議紀錄或文件內容：</label>
+    <textarea placeholder="（此 Demo 為展示用途，輸入內容不會影響結果）"></textarea>
+
+    <button onclick="showDemo()">🔍 產生 3 分鐘管理者摘要</button>
+
+    <div id="demoResult" class="result" style="display:none;">
+      <div class="block">
+        <h3>📌 核心重點</h3>
+        <ul>
+          <li>企業目前評估導入 AI 以改善決策效率與內部資訊整理流程。</li>
+          <li>首階段不涉及自動決策與 ERP 串接，降低導入風險。</li>
+          <li>管理層希望快速掌握重點、風險與下一步選項。</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h3 class="risk">⚠️ 主要風險提醒</h3>
+        <ul>
+          <li>成本風險：若未設定使用範圍，後續擴充可能導致預算失控。</li>
+          <li>人力風險：缺乏明確窗口將影響 AI 導入成效。</li>
+          <li>期待落差：過早要求全自動可能導致專案失敗。</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h3>▶️ 建議下一步（擇一）</h3>
+        <ul>
+          <li>先進行小規模測試（管理者摘要流程）。</li>
+          <li>補齊資料來源後再評估下一階段。</li>
+          <li>暫緩導入，維持現行流程。</li>
+        </ul>
+      </div>
+
+      <div class="note">＊本頁為 AI 輔助示意，不構成自動決策或實際系統承諾。</div>
+    </div>
+  </div>
+
+  <script>
+    function showDemo() {
+      document.getElementById('demoResult').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
+
+---
+
+# 八、靜態 Demo 變成「可用網站」完整銷售套件
+
+本章節包含三個部分：
+1️⃣ GitHub Pages 上線步驟（業務照做版）
+2️⃣ 銷售型首頁文案（直接可貼）
+3️⃣ Demo → 第一階段付費專案轉換設計
+
+---
+
+## ① GitHub Pages 上線步驟（不懂程式也能做）
+
+### Step 1｜建立展示用 Repo
+- 登入 GitHub
+- 點「New repository」
+- 名稱建議：`ai-summary-demo`
+- 設為 Public
+
+### Step 2｜上傳 Demo 檔案
+- 建立檔案：`index.html`
+- 將本文件中的 HTML Demo 原始碼完整貼上
+- Commit 儲存
+
+### Step 3｜開啟 GitHub Pages
+- 進入 Repo → Settings → Pages
+- Source 選 `main / root`
+- Save
+
+⏱ 約 1–3 分鐘後，你會得到一個網址：
+`https://你的帳號.github.io/ai-summary-demo`
+
+👉 這個網址就是你的「AI 展示網站」
+
+---
+
+## ② 銷售型首頁文案（建議直接用）
+
+### 首頁標題（H1）
+**AI 管理者摘要｜展示版 Demo**
+
+### 副標（一定要有）
+> 讓管理者在 3 分鐘內掌握重點、風險與下一步選項
+
+---
+
+### 你現在是不是遇到這些狀況？
+- 會議很多，但真正有用的重點很少
+- 報告很長，但老闆只想知道「該不該做」
+- 決策靠少數人記憶，資訊不透明
+
+---
+
+### 這個 Demo 在做什麼？
+- 將會議紀錄或文件
+- 整理成「管理者等級」的一頁摘要
+- 清楚列出：重點、風險、可選下一步
+
+👉 **AI 只輔助整理，不替人做決定**
+
+---
+
+### 這不是什麼？
+- ❌ 不是正式系統
+- ❌ 不連接 ERP / 內部資料
+- ❌ 不自動下決策
+
+---
+
+### 適合誰先試？
+- 公司負責人 / 高階主管
+- 正在評估 AI 導入的企業
+- 想降低決策溝通成本的團隊
+
+---
+
+## ③ Demo → 第一階段付費專案「轉換設計」
+
+### 你在 Demo 網站最後一定要放這一段
+
+---
+
+### 【下一步】如果你覺得這樣的摘要有幫助
+
+> 我們的第一階段專案，不是上 AI 系統，
+> 而是用你們自己的資料，
+> 跑一次「管理者摘要流程」的小測試。
+
+#### 第一階段會做什麼？
+- 使用你們實際的會議或文件
+- 建立專屬的摘要邏輯
+- 驗證管理層是否真的會使用
+
+#### 不會做什麼？
+- 不接 ERP
+- 不自動決策
+- 不影響現行流程
+
+👉 **是否進第二階段，完全取決於第一階段成效**
+
+---
+
+### CTA 建議文案（放按鈕）
+- 「預約 30 分鐘說明」
+- 「申請第一階段測試」
+
+（按鈕可先連到 Email / LINE，不必系統化）
+
+---
+
+## 業務用一句話總結（必背）
+
+>「這個網站不是產品，
+是幫你判斷：
+這件事值不值得用 AI 的工具。」
+
+---
+
